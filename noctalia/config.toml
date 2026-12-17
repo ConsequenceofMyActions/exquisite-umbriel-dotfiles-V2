@@ -1,0 +1,55 @@
+[shell]
+font_family = "JetBrainsMono Nerd Font"
+password_style = "random"
+settings_window_translucent = true
+umbriel_audio_provider_enabled = true
+
+[shell.greeter_sync]
+auto_sync = true
+
+[shell.panel]
+transparency_mode = "glass"
+
+[theme]
+source = "wallpaper"
+wallpaper_scheme = "muted"
+
+[theme.templates]
+builtin_ids = ["kitty", "luciole", "umbriel"]
+
+[bar.default]
+background_opacity = 0.65
+center = ["clock", "media"]
+concave_edge_corners = false
+end = [
+    "tray",
+    "notifications",
+    "clipboard",
+    "network",
+    "bluetooth",
+    "volume",
+    "brightness",
+    "battery",
+    "control-center",
+    "session",
+]
+font_family = "JetBrainsMono Nerd Font"
+margin_ends = 0
+radius = 0
+start = ["launcher", "wallpaper", "workspaces"]
+thickness = 35
+
+[widget.clock]
+format = "{:%I:%M %p}"
+
+[dock]
+background_opacity = 0.8
+
+[notification]
+background_opacity = 0.65
+
+[osd]
+background_opacity = 0.65
+
+[osd.kinds]
+lock_keys = false

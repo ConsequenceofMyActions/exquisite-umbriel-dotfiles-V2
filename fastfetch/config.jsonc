@@ -1,0 +1,79 @@
+{
+    "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
+    "logo": {
+        "type": "kitty-direct",
+        "source": "~/.config/fastfetch/pokemon.png",
+        "height": 14,
+        "padding": {
+            "top": 1,
+            "right": 3,
+            "left": 2
+        }
+    },
+    "display": {
+        "separator": " "
+    },
+    "modules": [
+        "break",
+        "break",
+        "break",
+        {
+            "type": "custom",
+            "format": "{#keys}╭────────────╮"
+        },
+        {
+            "type": "users",
+            "key": "│ {icon} users    │",
+            "compact": true,
+            "myselfOnly": true
+        },
+        {
+            "type": "uptime",
+            "key": "│ {icon} uptime   │"
+        },
+        {
+            "type": "os",
+            "key": "│ {icon} os       │",
+            "format": "{3} {12}"
+        },
+        {
+            "type": "host",
+            "key": "│ {icon} host     │"
+        },
+        {
+            "type": "kernel",
+            "key": "│ {icon} kernel   │"
+        },
+        {
+            "type": "wm",
+            "key": "│ {icon} wm       │"
+        },
+        {
+            "type": "terminal",
+            "key": "│ {icon} terminal │"
+        },
+        {
+            "type": "cpu",
+            "key": "│ {icon} cpu      │"
+        },
+        {
+            "type": "gpu",
+            "key": "│ {icon} gpu      │",
+            "hideType": "integrated",
+            "format": "NVIDIA GeForce GTX 1650"
+        },
+        {
+            "type": "disk",
+            "key": "│ {icon} disk     │",
+            "format": "{1} / {2} ({3})"
+        },
+        {
+            "type": "memory",
+            "key": "│ {icon} memory   │"
+        },
+        {
+            "type": "custom",
+            "format": "{#keys}╰────────────╯"
+        }
+    ]
+}
