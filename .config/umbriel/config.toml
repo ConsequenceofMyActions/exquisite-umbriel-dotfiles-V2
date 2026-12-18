@@ -18,7 +18,7 @@ mode = "1920x1080@120.002"
 position = [0, 0]
 scale = 1.25
 workspaces = "dynamic"
-workspace_axis = "horizontal"
+workspace_axis = "vertical"
 min_workspaces = 3
 
 [workspaces]
@@ -110,6 +110,13 @@ hardware_cursor = true
 "Mod+F" = { action = "window-toggle-maximize", repeat = false }
 "Mod+Shift+F" = { action = "window-toggle-fullscreen", repeat = false }
 
+# Layout modes
+"Mod+Shift+Space" = { action = "workspace-set-layout toggle scrolling dwindle master", repeat = false }
+"Mod+Alt+1" = { action = "workspace-set-layout scrolling", repeat = false }
+"Mod+Alt+2" = { action = "workspace-set-layout dwindle", repeat = false }
+"Mod+Alt+3" = { action = "workspace-set-layout master", repeat = false }
+"Mod+Alt+4" = { action = "workspace-set-layout stacking", repeat = false }
+
 # Sizing and grouping
 "Mod+R" = "window-cycle-primary-extent"
 "Mod+Shift+R" = "window-cycle-primary-extent-back"
@@ -165,7 +172,7 @@ hardware_cursor = true
 
 # Layout
 [layout]
-mode = "master"
+mode = "dwindle"
 gap = 3
 extent_presets = [0.5, 0.8, 1.0]
 
