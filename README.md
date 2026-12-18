@@ -1,4 +1,4 @@
-# exquisite-umbriel-dotfiles-V2
+# EUD2 - Exquisite Umbriel Dotfiles
 
 This is the main repo of my dotfiles and contains user configs for various apps.
 
