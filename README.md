@@ -4,6 +4,8 @@ This is the main repo of my dotfiles and contains user configs for various apps.
 
 My configs are part of the **Noctalia ecosystem**, which currently spans **Noctalia**, **Umbriel**, and **Luciole**.
 
+Curated CachyOS wallpapers are bundled in this repo, in the `wallpapers/` folder.
+
 ![screenshot](screenshots/desktop.png)
 
 > [!NOTE]
@@ -41,6 +43,7 @@ To update later, run `git pull` and copy again.
 | `.config/umbriel/`   | `config.toml`: keybinds, layout, rules, input  |
 | `.config/kitty/`     | `kitty.conf`                                   |
 | `.config/fastfetch/` | `config.jsonc` and `pokemon.png` (the logo)    |
+| `wallpapers/`        | Curated CachyOS wallpapers                     |
 
 ### Dependencies
 
@@ -182,3 +185,10 @@ Layouts are set per workspace, so these change the current workspace only.
 - The Fastfetch GPU line is hardcoded to `NVIDIA GeForce GTX 1650` in `.config/fastfetch/config.jsonc` (the `format` field of the `gpu` module). Change or remove it to show your own GPU.
 - The display settings in the Umbriel config target an `eDP-1` panel (1920x1080 @ 120Hz, scale 1.25). Adjust the `[output.eDP-1]` section for your monitor.
 - The Fastfetch logo (`pokemon.png`) is Pokémon artwork and belongs to its respective owners.
+- Noctalia generates its theme colours from the wallpaper, so changing the wallpaper changes the colours.
+
+## Credits
+
+- The Noctalia team, for Noctalia, Umbriel, and Luciole.
+- The CachyOS team, for the wallpapers and the distro.
+- Nintendo, for the Zoroark artwork used as the Fastfetch logo.
