@@ -16,7 +16,7 @@ Curated CachyOS wallpapers are bundled in this repo, in the `wallpapers/` folder
 | | |
 |---|---|
 | Shell | Noctalia |
-| Compositor | Umbriel (master layout by default) |
+| Compositor | Umbriel (dwindle layout by default) |
 | File manager | Luciole |
 | Terminal | kitty |
 | Font | JetBrainsMono Nerd Font |
