@@ -41,7 +41,7 @@ shadow = "#000000FF"
 
 # Input
 [input.keyboard]
-numlock_toggle = true
+numlock_toggle = false
 
 [input.touchpad]
 natural_scroll = true
