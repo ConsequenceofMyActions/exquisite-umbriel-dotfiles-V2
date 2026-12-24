@@ -29,7 +29,8 @@
         },
         {
             "type": "uptime",
-            "key": "│ {icon} uptime   │"
+            "key": "│ {icon} uptime   │",
+            "format": "{days}d {hours}h {minutes}m"
         },
         {
             "type": "os",
@@ -54,13 +55,14 @@
         },
         {
             "type": "cpu",
-            "key": "│ {icon} cpu      │"
+            "key": "│ {icon} cpu      │",
+            "format": "{name}"
         },
         {
             "type": "gpu",
             "key": "│ {icon} gpu      │",
             "hideType": "integrated",
-            "format": "NVIDIA GeForce GTX 1650"
+            "format": "{vendor} {name}"
         },
         {
             "type": "disk",
