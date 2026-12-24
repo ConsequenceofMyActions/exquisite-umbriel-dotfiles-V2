@@ -182,7 +182,6 @@ Layouts are set per workspace, so these change the current workspace only.
 
 ## Notes
 
-- The Fastfetch GPU line is hardcoded to `NVIDIA GeForce GTX 1650` in `.config/fastfetch/config.jsonc` (the `format` field of the `gpu` module). Change or remove it to show your own GPU.
 - The display settings in the Umbriel config target an `eDP-1` panel (1920x1080 @ 120Hz, scale 1.25). Adjust the `[output.eDP-1]` section for your monitor.
 - The Fastfetch logo (`pokemon.png`) is Pokémon artwork and belongs to its respective owners.
 - Noctalia generates its theme colours from the wallpaper, so changing the wallpaper changes the colours.
